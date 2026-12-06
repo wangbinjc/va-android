@@ -1,0 +1,16 @@
+{
+    "versionCode":  170,
+    "versionName":  "3.0.3-b1rc69",
+    "file":  "app-170-3.0.3-b1rc69.apk",
+    "parts":  [
+                  "app-170-3.0.3-b1rc69.apk.001",
+                  "app-170-3.0.3-b1rc69.apk.002",
+                  "app-170-3.0.3-b1rc69.apk.003",
+                  "app-170-3.0.3-b1rc69.apk.004",
+                  "app-170-3.0.3-b1rc69.apk.005"
+              ],
+    "sizeBytes":  35607109,
+    "sha256":  "55c9b59d19b7626ff5978405b4c97b102d29cecff79fdd56791909475d5042de",
+    "notes":  "真机 OTA 演练版（含 BOM 容错）",
+    "publishedAt":  "2026-12-06T16:10:08+08:00"
+}
