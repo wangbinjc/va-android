@@ -1,0 +1,16 @@
+{
+    "versionCode":  205,
+    "versionName":  "3.0.3-b1rc104",
+    "file":  "app-205-3.0.3-b1rc104.apk",
+    "parts":  [
+                  "app-205-3.0.3-b1rc104.apk.001",
+                  "app-205-3.0.3-b1rc104.apk.002",
+                  "app-205-3.0.3-b1rc104.apk.003",
+                  "app-205-3.0.3-b1rc104.apk.004",
+                  "app-205-3.0.3-b1rc104.apk.005"
+              ],
+    "sizeBytes":  35743762,
+    "sha256":  "9b464da156318235b36e8bd7242558f18aa879fa8d327a79e250e4df5731ca07",
+    "notes":  "真机回归缺陷修复：退出口令整句匹配（不再抢答业务指令）、onTaskRemoved 崩溃兜底、中文播报「安卓」",
+    "publishedAt":  "2026-12-23T19:00:43+08:00"
+}
